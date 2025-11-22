@@ -1,0 +1,42 @@
+@"
+# --- PARTIE FRONTEND (React) ---
+node_modules/
+frontend-react/node_modules/
+frontend-react/.env
+frontend-react/dist/
+.DS_Store
+
+# --- PARTIE BACKEND (Java/Spring) ---
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- IDE & EDITEURS ---
+# STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+"@ | Out-File -Encoding UTF8 .gitignore
